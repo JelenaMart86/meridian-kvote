@@ -1,0 +1,7 @@
+{
+  "name": "meridian-kvote-feed",
+  "private": true,
+  "type": "module",
+  "scripts": { "scrape": "node scrape.mjs" },
+  "dependencies": { "playwright": "1.49.1" }
+}
